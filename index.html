@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Inicio | Inkafarma</title>
+  <meta name="description" content="Inkafarma (proyecto académico): encuentra jarabes, pastillas, inyecciones y cremas, revisa tus compras activas y conoce nuestras sedes en Lima, Piura y Arequipa.">
+  <meta name="author" content="Alejandro Valentino Seminario Medina">
+  <meta name="theme-color" content="#0b6e4f">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://seminarioa.github.io/inkafarma-web/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Inkafarma">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Inicio | Inkafarma">
+  <meta property="og:description" content="Inkafarma (proyecto académico): encuentra jarabes, pastillas, inyecciones y cremas, revisa tus compras activas y conoce nuestras sedes en Lima, Piura y Arequipa.">
+  <meta property="og:url" content="https://seminarioa.github.io/inkafarma-web/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Inkafarma","url":"https://seminarioa.github.io/inkafarma-web/","inLanguage":"es-PE","description":"Sitio académico de farmacia con catálogo, sedes y área de cuenta.","potentialAction":{"@type":"SearchAction","target":"https://seminarioa.github.io/inkafarma-web/catalogo/index.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="header-top">
+      <div class="container-xl">
+        <div class="header-top__inner">
+          <a class="brand" href="index.html" aria-label="Inkafarma, ir a la página de inicio">
+            <svg class="brand-mark " width="46" height="46" viewBox="0 0 46 46" aria-hidden="true" focusable="false">
+    <circle cx="23" cy="23" r="21.5" fill="#16a36f" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M18 6h10v12h12v10H28v12H18V28H6V18h12z" fill="#ffe01b"/>
+    <path d="M20 12h6v8h8v6h-8v8h-6v-8h-8v-6h8z" fill="#e3262f"/>
+  </svg>
+            <span>Inkafarma</span>
+          </a>
+
+          <form class="header-search" action="catalogo/index.html" method="get" role="search">
+            <label class="visually-hidden" for="buscar-global">Buscar en el catálogo</label>
+            <div class="input-group">
+              <span class="input-group-text"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+              <input class="form-control" type="search" id="buscar-global" name="q" placeholder="Buscar medicamentos, marcas…" autocomplete="off">
+              <button class="btn btn-sun" type="submit">Buscar</button>
+            </div>
+          </form>
+
+          <div class="header-account">
+            <span class="header-greeting d-none d-md-inline">Hola, <strong>Alejandro</strong></span>
+            <a class="btn-logout" href="index.html" title="Volver al inicio de sesión">Cerrar sesión</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar main-nav" aria-label="Principal">
+      <div class="container-xl">
+        <ul class="navbar-nav nav-main w-100">
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="catalogo/index.html">Catálogo</a></li>
+          <li class="nav-item"><a class="nav-link" href="locales/index.html">Locales</a></li>
+          <li class="nav-item"><a class="nav-link" href="informacion/index.html">Información</a></li>
+          <li class="nav-item"><a class="nav-link" href="cuenta/index.html">Mi cuenta</a></li>
+          <li class="nav-item nav-cart-item">
+            <a class="nav-link nav-cart" href="carrito.html">
+              <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.8l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.2a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg>
+              <span>Carrito</span>
+              <span class="cart-badge">2</span>
+              <span class="visually-hidden">productos</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+<section class="hero">
+      <div class="container-xl">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <p class="hero-eyebrow animate-fade-up"><span class="hero-eyebrow__dot" aria-hidden="true"></span> Tu farmacia de confianza, ahora más cerca</p>
+            <h1 class="hero-title animate-fade-up delay-1">Bienvenido, Alejandro. <span class="text-highlight">Tu salud, a un clic.</span></h1>
+            <p class="lead animate-fade-up delay-2">Encuentra medicamentos, revisa tus compras activas y recibe orientación farmacéutica desde cualquier dispositivo.</p>
+            <div class="d-flex flex-wrap gap-2 animate-fade-up delay-3">
+              <a class="btn btn-brand btn-lg" href="catalogo/index.html">Explorar catálogo <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn-outline-brand btn-lg" href="cuenta/compras.html">Ver mis compras</a>
+            </div>
+            <ul class="hero-points list-unstyled d-flex flex-wrap gap-3 gap-md-4 mt-4 mb-0 animate-fade-up delay-4">
+              <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Envío gratis desde S/ 50</li>
+              <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Recojo en tienda en 2 horas</li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="hero-art animate-fade-up delay-2">
+              <svg class="hero-art__main" viewBox="0 0 460 420" role="img" aria-labelledby="hero-art-title">
+    <title id="hero-art-title">Escudo de salud con una cruz de farmacia, una cápsula y una hoja</title>
+    <defs>
+      <linearGradient id="hero-shield" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#12a06c"/>
+        <stop offset="1" stop-color="#07533d"/>
+      </linearGradient>
+      <linearGradient id="hero-ring" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffe01b"/>
+        <stop offset="1" stop-color="#f2b800"/>
+      </linearGradient>
+    </defs>
+    <circle cx="235" cy="212" r="178" fill="#d9f2e6"/>
+    <circle cx="235" cy="212" r="138" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="7 11"/>
+    <circle cx="72" cy="96" r="17" fill="#ffe01b" opacity=".9"/>
+    <circle cx="398" cy="330" r="13" fill="#e3262f" opacity=".85"/>
+    <circle cx="388" cy="88" r="8" fill="#12a06c" opacity=".6"/>
+    <circle cx="84" cy="318" r="10" fill="#12a06c" opacity=".45"/>
+    <ellipse cx="235" cy="374" rx="134" ry="19" fill="#053f2f" opacity=".12"/>
+    <path d="M235 58c34 20 76 26 106 28v98c0 82-56 136-106 160-50-24-106-78-106-160V86c30-2 72-8 106-28z" fill="url(#hero-shield)"/>
+    <path d="M235 58c34 20 76 26 106 28v98c0 82-56 136-106 160-50-24-106-78-106-160V86c30-2 72-8 106-28z" fill="none" stroke="#ffffff" stroke-width="5" opacity=".9"/>
+    <path d="M214 124h42v62h62v42h-62v66h-42v-66h-62v-42h62z" fill="#ffffff"/>
+    <path d="M223 133h24v54h-24zM232 142h6v6h-6z" fill="#ffe01b" opacity="0"/>
+    <circle cx="235" cy="209" r="19" fill="#ffe01b"/>
+    <path d="M235 199v20M225 209h20" stroke="#07533d" stroke-width="6" stroke-linecap="round"/>
+    <g transform="rotate(-28 92 226)">
+      <rect x="48" y="204" width="92" height="44" rx="22" fill="#ffffff" stroke="#07533d" stroke-width="4"/>
+      <path d="M94 204h24a22 22 0 0 1 0 44H94z" fill="#ffb703" stroke="#07533d" stroke-width="4"/>
+      <path d="M70 216v20" stroke="#d9f2e6" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="rotate(24 372 222)">
+      <path d="M372 258c-30-22-44-42-44-62a24 24 0 0 1 44-12 24 24 0 0 1 44 12c0 20-14 40-44 62z" fill="#ffffff" stroke="#07533d" stroke-width="4"/>
+      <path d="M372 196c0 18-2 34-8 48" fill="none" stroke="#12a06c" stroke-width="4" stroke-linecap="round"/>
+      <path d="M366 214c-8-4-14-10-16-18 10 0 18 4 22 12" fill="#12a06c"/>
+    </g>
+    <circle cx="372" cy="222" r="25" fill="none" stroke="url(#hero-ring)" stroke-width="5" stroke-dasharray="6 9" stroke-linecap="round"/>
+  </svg>
+              <div class="float-chip chip-1" aria-hidden="true">
+                <span class="float-chip__icon"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13v11H1z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="6" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></svg></span>
+                <span><strong>Envío gratis</strong><small>desde S/ 50</small></span>
+              </div>
+              <div class="float-chip chip-2" aria-hidden="true">
+                <span class="float-chip__icon float-chip__icon--sun"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+                <span><strong>3 compras activas</strong><small>listas para seguir</small></span>
+              </div>
+              <div class="float-chip chip-3" aria-hidden="true">
+                <span class="float-chip__icon float-chip__icon--red"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                <span><strong>100 % seguro</strong><small>compra protegida</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm benefits-band" aria-label="Beneficios de comprar en Inkafarma">
+      <div class="container-xl">
+        <div class="row g-3">
+          <div class="col-sm-6 col-lg-3">
+            <div class="benefit h-100 animate-fade-up delay-1">
+              <span class="benefit__icon"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 5h13v11H1z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="6" cy="18.5" r="2"/><circle cx="17.5" cy="18.5" r="2"/></svg></span>
+              <div>
+                <h2 class="h6 mb-1">Envío gratis desde S/ 50</h2>
+                <p class="small text-secondary mb-0">Recibe tu pedido en 2 horas en Lima y Arequipa.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="benefit h-100 animate-fade-up delay-2">
+              <span class="benefit__icon"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <div>
+                <h2 class="h6 mb-1">Farmacéuticos colegiados</h2>
+                <p class="small text-secondary mb-0">Te orientamos antes y después de tu compra.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="benefit h-100 animate-fade-up delay-3">
+              <span class="benefit__icon"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></span>
+              <div>
+                <h2 class="h6 mb-1">Recojo en tienda en 2 horas</h2>
+                <p class="small text-secondary mb-0">Elige tu sede y recoge sin costo adicional.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <div class="benefit h-100 animate-fade-up delay-4">
+              <span class="benefit__icon"><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span>
+              <div>
+                <h2 class="h6 mb-1">Pago seguro</h2>
+                <p class="small text-secondary mb-0">Tarjeta, Yape, Plin o efectivo contra entrega.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section">
+      <div class="container-xl">
+        <div class="section-head d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <p class="ink-eyebrow">Explora por categoría</p>
+            <h2 class="display-6 mb-0">¿Qué necesitas hoy?</h2>
+          </div>
+          <a class="link-brand fw-semibold" href="catalogo/index.html">Ver todo el catálogo <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-6 col-lg-3">
+            <a class="category-card cat-jarabes" href="catalogo/jarabes.html">
+              <span class="category-card__icon" aria-hidden="true"><svg viewBox="0 0 120 120" role="img" aria-label="Frasco de jarabe" xmlns="http://www.w3.org/2000/svg">
+    <rect x="44" y="10" width="32" height="14" rx="4" fill="#b45309"/>
+    <rect x="50" y="22" width="20" height="12" fill="#d97706" opacity=".55"/>
+    <rect x="30" y="32" width="60" height="76" rx="15" fill="#fffdf8" stroke="#b45309" stroke-width="3"/>
+    <path d="M33 58h54v34a12 12 0 0 1-12 12H45a12 12 0 0 1-12-12z" fill="#fde68a" opacity=".85"/>
+    <rect x="38" y="58" width="44" height="32" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+    <path d="M60 64v20M50 74h20" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 42h40" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </svg></span>
+              <span class="category-card__body">
+                <span class="category-card__name">Jarabes</span>
+                <span class="category-card__text">Alivio y bienestar para toda la familia</span>
+              </span>
+              <span class="category-card__meta">5 productos <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="category-card cat-pastillas" href="catalogo/pastillas.html">
+              <span class="category-card__icon" aria-hidden="true"><svg viewBox="0 0 120 120" role="img" aria-label="Cápsula y tableta" xmlns="http://www.w3.org/2000/svg">
+    <g transform="rotate(-32 60 60)">
+      <rect x="18" y="42" width="76" height="36" rx="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+      <path d="M56 42h20a18 18 0 0 1 0 36H56z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>
+      <path d="M36 51v18" stroke="#bfdbfe" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <circle cx="88" cy="90" r="15" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M79 90h18" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="28" cy="94" r="7" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+  </svg></span>
+              <span class="category-card__body">
+                <span class="category-card__name">Pastillas</span>
+                <span class="category-card__text">Analgésicos, antialérgicos y vitaminas</span>
+              </span>
+              <span class="category-card__meta">6 productos <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="category-card cat-inyecciones" href="catalogo/inyecciones.html">
+              <span class="category-card__icon" aria-hidden="true"><svg viewBox="0 0 120 120" role="img" aria-label="Frasco inyectable" xmlns="http://www.w3.org/2000/svg">
+    <rect x="46" y="10" width="28" height="16" rx="5" fill="#6d28d9"/>
+    <rect x="40" y="26" width="40" height="12" rx="3" fill="#a78bfa"/>
+    <rect x="32" y="38" width="56" height="72" rx="13" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+    <path d="M35 68h50v28a10 10 0 0 1-10 10H45a10 10 0 0 1-10-10z" fill="#ddd6fe" stroke="#6d28d9" stroke-width="2.5"/>
+    <rect x="44" y="56" width="32" height="22" rx="5" fill="#ffffff" stroke="#6d28d9" stroke-width="2.5"/>
+    <path d="M60 61v12M54 67h12" stroke="#6d28d9" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M90 82h14M97 75v14" stroke="#6d28d9" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  </svg></span>
+              <span class="category-card__body">
+                <span class="category-card__name">Inyecciones</span>
+                <span class="category-card__text">Aplicación segura en nuestras sedes</span>
+              </span>
+              <span class="category-card__meta">5 productos <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+          <div class="col-6 col-lg-3">
+            <a class="category-card cat-cremas" href="catalogo/cremas.html">
+              <span class="category-card__icon" aria-hidden="true"><svg viewBox="0 0 120 120" role="img" aria-label="Tubo de crema" xmlns="http://www.w3.org/2000/svg">
+    <rect x="34" y="12" width="52" height="10" rx="3" fill="#be185d"/>
+    <path d="M38 22h44l7 62H31z" fill="#fffafc" stroke="#be185d" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="42" y="38" width="36" height="28" rx="6" fill="#fbcfe8" stroke="#be185d" stroke-width="2.5"/>
+    <path d="M60 44v16M52 52h16" stroke="#be185d" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="44" y="84" width="32" height="22" rx="6" fill="#be185d"/>
+    <path d="M51 95h18" stroke="#fbcfe8" stroke-width="3" stroke-linecap="round"/>
+  </svg></span>
+              <span class="category-card__body">
+                <span class="category-card__name">Cremas</span>
+                <span class="category-card__text">Cuidado y protección de tu piel</span>
+              </span>
+              <span class="category-card__meta">5 productos <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section--mint" aria-labelledby="titulo-ofertas">
+      <div class="container-xl">
+        <div class="section-head d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <p class="ink-eyebrow">Ofertas y recomendados</p>
+            <h2 id="titulo-ofertas" class="display-6 mb-0">Ahorra en lo que cuidas</h2>
+          </div>
+          <p class="mb-0 text-secondary">Precios especiales por tiempo limitado.</p>
+        </div>
+        <div class="row g-3 g-lg-4">
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card ink-product h-100">
+    <div class="ink-product__art art-jarabes">
+      <span class="badge badge-offer ink-product__tag">Oferta</span>
+      <svg viewBox="0 0 120 120" role="img" aria-label="Frasco de jarabe" xmlns="http://www.w3.org/2000/svg">
+    <rect x="44" y="10" width="32" height="14" rx="4" fill="#b45309"/>
+    <rect x="50" y="22" width="20" height="12" fill="#d97706" opacity=".55"/>
+    <rect x="30" y="32" width="60" height="76" rx="15" fill="#fffdf8" stroke="#b45309" stroke-width="3"/>
+    <path d="M33 58h54v34a12 12 0 0 1-12 12H45a12 12 0 0 1-12-12z" fill="#fde68a" opacity=".85"/>
+    <rect x="38" y="58" width="44" height="32" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+    <path d="M60 64v20M50 74h20" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 42h40" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </svg>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <p class="ink-product__cat mb-1">Jarabes</p>
+      <h3 class="h6 ink-product__name">Jarabe para la tos infantil</h3>
+      <p class="ink-product__presentation mb-2">120 ml · sabor fresa</p>
+      <p class="ink-product__desc mb-3">Alivia la tos y la congestión nasal en niños desde los 2 años.</p>
+      
+      <p class="ink-price mb-3">
+        <span class="ink-price__now">S/ 18.90</span>
+        <span class="ink-price__old"><span class="visually-hidden">Antes: </span>S/ 23.90</span>
+      </p>
+      <a class="btn btn-brand w-100 mt-auto" href="carrito.html" aria-label="Agregar al carrito: Jarabe para la tos infantil (abre la página del carrito)">
+        <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.8l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.2a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg> Agregar al carrito
+      </a>
+    </div>
+  </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card ink-product h-100">
+    <div class="ink-product__art art-jarabes">
+      <span class="badge badge-best ink-product__tag">Más vendido</span>
+      <svg viewBox="0 0 120 120" role="img" aria-label="Frasco de jarabe" xmlns="http://www.w3.org/2000/svg">
+    <rect x="44" y="10" width="32" height="14" rx="4" fill="#b45309"/>
+    <rect x="50" y="22" width="20" height="12" fill="#d97706" opacity=".55"/>
+    <rect x="30" y="32" width="60" height="76" rx="15" fill="#fffdf8" stroke="#b45309" stroke-width="3"/>
+    <path d="M33 58h54v34a12 12 0 0 1-12 12H45a12 12 0 0 1-12-12z" fill="#fde68a" opacity=".85"/>
+    <rect x="38" y="58" width="44" height="32" rx="6" fill="#ffffff" stroke="#b45309" stroke-width="2.5"/>
+    <path d="M60 64v20M50 74h20" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+    <path d="M40 42h40" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+  </svg>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <p class="ink-product__cat mb-1">Jarabes</p>
+      <h3 class="h6 ink-product__name">Antigripal sabor limón</h3>
+      <p class="ink-product__presentation mb-2">150 ml</p>
+      <p class="ink-product__desc mb-3">Alivio de fiebre, dolor de cabeza y malestar general.</p>
+      
+      <p class="ink-price mb-3">
+        <span class="ink-price__now">S/ 22.50</span>
+        
+      </p>
+      <a class="btn btn-brand w-100 mt-auto" href="carrito.html" aria-label="Agregar al carrito: Antigripal sabor limón (abre la página del carrito)">
+        <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.8l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.2a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg> Agregar al carrito
+      </a>
+    </div>
+  </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card ink-product h-100">
+    <div class="ink-product__art art-pastillas">
+      <span class="badge badge-offer ink-product__tag">Oferta</span>
+      <svg viewBox="0 0 120 120" role="img" aria-label="Cápsula y tableta" xmlns="http://www.w3.org/2000/svg">
+    <g transform="rotate(-32 60 60)">
+      <rect x="18" y="42" width="76" height="36" rx="18" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+      <path d="M56 42h20a18 18 0 0 1 0 36H56z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="3"/>
+      <path d="M36 51v18" stroke="#bfdbfe" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <circle cx="88" cy="90" r="15" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+    <path d="M79 90h18" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="28" cy="94" r="7" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2.5"/>
+  </svg>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <p class="ink-product__cat mb-1">Pastillas</p>
+      <h3 class="h6 ink-product__name">Vitamina C 500 mg</h3>
+      <p class="ink-product__presentation mb-2">30 tabletas</p>
+      <p class="ink-product__desc mb-3">Fortalece el sistema inmunológico y ayuda a absorber el hierro.</p>
+      
+      <p class="ink-price mb-3">
+        <span class="ink-price__now">S/ 19.90</span>
+        <span class="ink-price__old"><span class="visually-hidden">Antes: </span>S/ 24.90</span>
+      </p>
+      <a class="btn btn-brand w-100 mt-auto" href="carrito.html" aria-label="Agregar al carrito: Vitamina C 500 mg (abre la página del carrito)">
+        <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.8l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.2a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg> Agregar al carrito
+      </a>
+    </div>
+  </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3">
+            <article class="card ink-product h-100">
+    <div class="ink-product__art art-cremas">
+      <span class="badge badge-offer ink-product__tag">Oferta</span>
+      <svg viewBox="0 0 120 120" role="img" aria-label="Tubo de crema" xmlns="http://www.w3.org/2000/svg">
+    <rect x="34" y="12" width="52" height="10" rx="3" fill="#be185d"/>
+    <path d="M38 22h44l7 62H31z" fill="#fffafc" stroke="#be185d" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="42" y="38" width="36" height="28" rx="6" fill="#fbcfe8" stroke="#be185d" stroke-width="2.5"/>
+    <path d="M60 44v16M52 52h16" stroke="#be185d" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="44" y="84" width="32" height="22" rx="6" fill="#be185d"/>
+    <path d="M51 95h18" stroke="#fbcfe8" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+    </div>
+    <div class="card-body d-flex flex-column">
+      <p class="ink-product__cat mb-1">Cremas</p>
+      <h3 class="h6 ink-product__name">Protector solar FPS 50</h3>
+      <p class="ink-product__presentation mb-2">80 g</p>
+      <p class="ink-product__desc mb-3">Protección alta UVA/UVB, resistente al agua.</p>
+      
+      <p class="ink-price mb-3">
+        <span class="ink-price__now">S/ 49.90</span>
+        <span class="ink-price__old"><span class="visually-hidden">Antes: </span>S/ 57.90</span>
+      </p>
+      <a class="btn btn-brand w-100 mt-auto" href="carrito.html" aria-label="Agregar al carrito: Protector solar FPS 50 (abre la página del carrito)">
+        <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3h2.8l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h9.2a1.5 1.5 0 0 0 1.5-1.2L21.5 7H6"/></svg> Agregar al carrito
+      </a>
+    </div>
+  </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section">
+      <div class="container-xl">
+        <div class="account-spotlight ink-card p-4 p-lg-5">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-5">
+              <p class="ink-eyebrow">Hola de nuevo, Alejandro</p>
+              <h2 class="mb-3">Tus compras y tu perfil, siempre a mano</h2>
+              <p class="text-secondary mb-4">Tienes 3 pedidos activos. Revisa el estado de tu delivery, actualiza tus alergias o repite un pedido anterior.</p>
+              <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-brand" href="cuenta/compras.html">Ver mis compras <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="btn btn-outline-brand" href="cuenta/perfil.html">Editar mi perfil</a>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <ul class="list-unstyled row g-3 mb-0">
+                <li class="col-sm-4">
+                  <div class="stat-tile h-100">
+                    <span class="stat-tile__num">3</span>
+                    <span class="stat-tile__label">pedidos activos</span>
+                  </div>
+                </li>
+                <li class="col-sm-4">
+                  <div class="stat-tile h-100">
+                    <span class="stat-tile__num">10</span>
+                    <span class="stat-tile__label">pedidos en tu historial</span>
+                  </div>
+                </li>
+                <li class="col-sm-4">
+                  <div class="stat-tile stat-tile--sun h-100">
+                    <span class="stat-tile__num">2</span>
+                    <span class="stat-tile__label">productos en el carrito</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section--mint" aria-labelledby="titulo-sedes-home">
+      <div class="container-xl">
+        <div class="section-head d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+          <div>
+            <p class="ink-eyebrow">Nuestras sedes</p>
+            <h2 id="titulo-sedes-home" class="display-6 mb-0">Estamos cerca de ti</h2>
+          </div>
+          <a class="link-brand fw-semibold" href="locales/index.html">Conocer todas las sedes <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card ink-card hover-lift h-100 overflow-hidden">
+      <div class="sede-card__map art-lima" aria-hidden="true">
+        <svg viewBox="0 0 320 140" focusable="false">
+          <path d="M0 100 C60 70 110 110 170 82 S280 60 320 88 V140 H0 Z" fill="rgba(255,255,255,.35)"/>
+          <path d="M0 40 C70 20 120 55 190 30 S270 18 320 36" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3" stroke-dasharray="8 8"/>
+          <circle cx="160" cy="66" r="26" fill="#ffffff" opacity=".9"/>
+          <path d="M160 44a15 15 0 0 0-15 15c0 11 15 25 15 25s15-14 15-25a15 15 0 0 0-15-15z" fill="#0b6e4f"/>
+          <circle cx="160" cy="59" r="5.5" fill="#ffe01b"/>
+        </svg>
+        <span class="badge badge-soft-green sede-card__city">Lima</span>
+      </div>
+      <div class="card-body d-flex flex-column p-4">
+        <h3 class="h5 mb-2">Sede Lima</h3>
+        <p class="d-flex gap-2 small mb-2"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg><span>Av. Arequipa 2450, Lince, Lima</span></p>
+        <p class="d-flex gap-2 small text-secondary mb-3"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a viernes: 7:00 a.m. – 10:00 p.m.</span></p>
+        <p class="small text-secondary mb-3">Sede principal con área de aplicación de inyectables y atención pediátrica.</p>
+        <a class="btn btn-soft mt-auto align-self-start" href="locales/lima.html" aria-label="Ver horarios y servicios de la Sede Lima">Ver sede <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card ink-card hover-lift h-100 overflow-hidden">
+      <div class="sede-card__map art-piura" aria-hidden="true">
+        <svg viewBox="0 0 320 140" focusable="false">
+          <path d="M0 100 C60 70 110 110 170 82 S280 60 320 88 V140 H0 Z" fill="rgba(255,255,255,.35)"/>
+          <path d="M0 40 C70 20 120 55 190 30 S270 18 320 36" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3" stroke-dasharray="8 8"/>
+          <circle cx="160" cy="66" r="26" fill="#ffffff" opacity=".9"/>
+          <path d="M160 44a15 15 0 0 0-15 15c0 11 15 25 15 25s15-14 15-25a15 15 0 0 0-15-15z" fill="#0b6e4f"/>
+          <circle cx="160" cy="59" r="5.5" fill="#ffe01b"/>
+        </svg>
+        <span class="badge badge-soft-green sede-card__city">Piura</span>
+      </div>
+      <div class="card-body d-flex flex-column p-4">
+        <h3 class="h5 mb-2">Sede Piura</h3>
+        <p class="d-flex gap-2 small mb-2"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg><span>Av. Sánchez Cerro 380, Piura</span></p>
+        <p class="d-flex gap-2 small text-secondary mb-3"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a viernes: 7:30 a.m. – 9:30 p.m.</span></p>
+        <p class="small text-secondary mb-3">Sede con delivery el mismo día para pedidos confirmados antes de las 5:00 p.m.</p>
+        <a class="btn btn-soft mt-auto align-self-start" href="locales/piura.html" aria-label="Ver horarios y servicios de la Sede Piura">Ver sede <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card ink-card hover-lift h-100 overflow-hidden">
+      <div class="sede-card__map art-arequipa" aria-hidden="true">
+        <svg viewBox="0 0 320 140" focusable="false">
+          <path d="M0 100 C60 70 110 110 170 82 S280 60 320 88 V140 H0 Z" fill="rgba(255,255,255,.35)"/>
+          <path d="M0 40 C70 20 120 55 190 30 S270 18 320 36" fill="none" stroke="rgba(255,255,255,.7)" stroke-width="3" stroke-dasharray="8 8"/>
+          <circle cx="160" cy="66" r="26" fill="#ffffff" opacity=".9"/>
+          <path d="M160 44a15 15 0 0 0-15 15c0 11 15 25 15 25s15-14 15-25a15 15 0 0 0-15-15z" fill="#0b6e4f"/>
+          <circle cx="160" cy="59" r="5.5" fill="#ffe01b"/>
+        </svg>
+        <span class="badge badge-soft-green sede-card__city">Arequipa</span>
+      </div>
+      <div class="card-body d-flex flex-column p-4">
+        <h3 class="h5 mb-2">Sede Arequipa</h3>
+        <p class="d-flex gap-2 small mb-2"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg><span>Calle Mercaderes 118, Cercado, Arequipa</span></p>
+        <p class="d-flex gap-2 small text-secondary mb-3"><svg class="ink-icon mt-1" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a viernes: 7:00 a.m. – 9:00 p.m.</span></p>
+        <p class="small text-secondary mb-3">Sede con área de aplicación de vacunas de lunes a sábado.</p>
+        <a class="btn btn-soft mt-auto align-self-start" href="locales/arequipa.html" aria-label="Ver horarios y servicios de la Sede Arequipa">Ver sede <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section section-sm">
+      <div class="container-xl">
+        <div class="cta-band d-flex flex-column flex-lg-row align-items-lg-center justify-content-between gap-3 p-4 p-lg-5">
+          <div>
+            <h2 class="h3 mb-2 text-white">¿Tienes dudas sobre un medicamento?</h2>
+            <p class="mb-0">Escríbenos o visítanos: un químico farmacéutico te orienta sin costo.</p>
+          </div>
+          <a class="btn btn-sun btn-lg flex-shrink-0" href="informacion/contacto.html">Contáctanos <svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-xl py-5">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="brand brand--footer" href="index.html" aria-label="Inkafarma, ir a la página de inicio">
+            <svg class="brand-mark " width="46" height="46" viewBox="0 0 46 46" aria-hidden="true" focusable="false">
+    <circle cx="23" cy="23" r="21.5" fill="#16a36f" stroke="#ffffff" stroke-width="2.5"/>
+    <path d="M18 6h10v12h12v10H28v12H18V28H6V18h12z" fill="#ffe01b"/>
+    <path d="M20 12h6v8h8v6h-8v8h-6v-8h-8v-6h8z" fill="#e3262f"/>
+  </svg>
+            <span>Inkafarma</span>
+          </a>
+          <p class="mt-3 mb-3 footer-text">Tu farmacia de confianza: medicamentos, cuidado personal y orientación farmacéutica en Lima, Piura y Arequipa.</p>
+          <p class="footer-note mb-0">Proyecto académico de Desarrollo Web (IDAT). No es el sitio oficial de Inkafarma.</p>
+        </div>
+
+        <div class="col-6 col-lg-2">
+          <h2 class="footer-title">Explora</h2>
+          <ul class="list-unstyled footer-links mb-0">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo/index.html">Catálogo</a></li>
+            <li><a href="locales/index.html">Locales</a></li>
+            <li><a href="informacion/index.html">Información</a></li>
+            <li><a href="cuenta/index.html">Mi cuenta</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-lg-3">
+          <h2 class="footer-title">Enlaces legales</h2>
+          <nav aria-label="Enlaces legales">
+            <ul class="list-unstyled footer-links mb-0">
+              <li><a href="informacion/terminos.html">Términos y condiciones</a></li>
+              <li><a href="informacion/legal.html">Información legal</a></li>
+              <li><a href="informacion/contacto.html">Contáctanos</a></li>
+              <li><a href="mapa-del-sitio.html">Mapa del sitio</a></li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="col-lg-3">
+          <h2 class="footer-title">Contacto</h2>
+          <ul class="list-unstyled footer-contact mb-0">
+            <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg><span><a href="tel:+5115550140">(01) 555 0140</a></span></li>
+            <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><a href="mailto:hola@inkafarma-demo.pe">hola@inkafarma-demo.pe</a></span></li>
+            <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Lunes a domingo, de 7:00 a.m. a 10:00 p.m.</span></li>
+            <li><svg class="ink-icon " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.8"/></svg><span>Av. Arequipa 2450, Lince, Lima</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom mt-4 pt-4 d-flex flex-column flex-md-row gap-2 justify-content-between">
+        <p class="mb-0">&copy; <time datetime="2026">2026</time> Inkafarma · Proyecto académico de Desarrollo Web (IDAT) — no es el sitio oficial.</p>
+        <p class="mb-0">Elaborado por Alejandro Seminario · Bootstrap 5.3</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
