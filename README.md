@@ -43,8 +43,11 @@ inkafarma-web/
     ├── fonts/sora-latin-variable.woff2 Fuente personalizada para títulos
     ├── fonts/inter-latin-variable.woff2 Fuente personalizada para texto
     ├── img/favicon.svg
+    ├── img/icons/*.svg                Iconos Font Awesome Free 6.7.2 (CC BY 4.0, https://fontawesome.com)
     └── vendor/bootstrap/bootstrap.min.css (5.3.3 local)
 ```
+
+Los iconos de productos, marca, buscador, carrito y beneficios son SVGs oficiales de **Font Awesome Free** descargados en `assets/img/icons/` y enlazados con `<img>`; no se dibujan iconos a mano ni se usa JavaScript.
 
 ## 4. Cumplimiento de la rúbrica
 
