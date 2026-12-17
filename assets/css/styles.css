@@ -54,7 +54,7 @@ h1{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;line-height:1.1}
 .account-link{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:46px;padding:.55rem .8rem;border-radius:.7rem;color:var(--bs-body-color);font-family:"Sora",sans-serif;font-size:.92rem;font-weight:600;text-decoration:none;transition:background-color .25s,color .25s}
 .account-link:hover{background:var(--suave);color:var(--verde-oscuro)} .account-link[aria-current]{background:var(--mint);color:var(--verde-oscuro);box-shadow:inset 3px 0 0 var(--verde)} .account-link--soon,.account-link--soon:hover{cursor:default;opacity:.72;background:transparent;color:var(--bs-body-color)}
 .form-section{min-width:0;margin:0 0 1.25rem;padding:.2rem 1.25rem 1.25rem;border:1px solid var(--linea);border-radius:1rem;background:#fff;box-shadow:var(--sombra)} .form-section>legend{display:inline;width:auto;margin:0 0 .5rem;padding:0 .4rem;font-family:"Sora",sans-serif;font-size:1.05rem;font-weight:700}
-.form-hint{color:#52675f;font-size:.84rem;line-height:1.5} .required-mark{color:var(--rojo,#dc3545);font-weight:700;text-decoration:none;cursor:help}
+.form-hint{color:#52675f;font-size:.84rem;line-height:1.5} .required-mark{color:#dc3545;font-weight:700;text-decoration:none;cursor:help}
 .avatar-circle{display:inline-grid;place-items:center;width:104px;height:104px;border:3px solid var(--verde);border-radius:50%;background:var(--mint);color:var(--verde-oscuro);font-family:"Sora",sans-serif;font-size:1.9rem;font-weight:800;box-shadow:0 0 0 6px var(--suave)}
 .danger-zone{padding:1.2rem;border:1px solid #f0b6bd;border-radius:1rem;background:#fff6f7} .danger-zone h2{color:#dc3545} .confirm-box{display:none} .confirm-box:target{display:block;animation:aparecer .4s ease both}
 /* Carrito */
@@ -66,7 +66,7 @@ h1{font-size:clamp(2rem,4.5vw,3.2rem);font-weight:800;line-height:1.1}
 .site-footer{background:var(--verde-noche);color:#d6e9e1} .footer-title{margin-bottom:.8rem;color:#fff;font-size:.8rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
 .footer-text{color:#b9d6ca;font-size:.92rem} .footer-note{color:#93b7a9;font-size:.82rem} .footer-links a{display:inline-block;padding:.2rem 0;color:#d6e9e1;font-size:.9rem;text-decoration:none;transition:color .25s,padding-left .25s} .footer-links a:hover{color:var(--acento);padding-left:.2rem}
 .footer-contact li{padding:.22rem 0;color:#c4ded3;font-size:.9rem} .footer-contact a{color:#d6e9e1;text-decoration:none} .footer-contact a:hover{color:var(--acento);text-decoration:underline} .footer-bottom{border-top:1px solid rgba(255,255,255,.14);color:#a3c3b6;font-size:.84rem}
-/* 6 animaciones @keyframes: 1 aparecer | 2 flotar | 3 latido | 4 onda | 5 destello | 6 aparecer-fila (transiciones: botones, tarjetas, menú, formularios y enlaces) */
+/* 5 animaciones @keyframes: aparecer (textos y confirmación) | flotar (ilustración) | latido (logo y contador) | onda (titular) | destello (barra de envío). Transiciones: botones, tarjetas, menú, formularios y enlaces. */
 @keyframes aparecer{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 @keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
 @keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
