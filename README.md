@@ -101,6 +101,8 @@ inkafarma-web/
 
 ## 5. Animaciones y transiciones CSS
 
+El CSS define **7 `@keyframes`** agrupados en **6 efectos**:
+
 | # | Animación (`@keyframes`) | Efecto | Dónde se ve |
 |---|---|---|---|
 | 1 | `ink-fade-up` | Aparición suave con desplazamiento vertical y opacidad | Títulos y textos del hero y de las cabeceras de página; respuestas del FAQ; retrasos escalonados `.delay-1` a `.delay-4`. |
