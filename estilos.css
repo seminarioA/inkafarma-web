@@ -51,17 +51,7 @@ details[open] > p, .aviso:target, .ventana:popover-open { animation: desplegar 0
 .aviso:not(:target) { display: none; }
 .ventana { max-width: 26rem; }
 
-/* 4. EXTRA: el total se calcula con contadores de CSS (precio x cantidad) */
-main { counter-reset: total unidades; }
-.producto { --cantidad: 0; counter-increment: total calc(var(--precio) * var(--cantidad)) unidades var(--cantidad); }
-.producto:has([value="1"]:checked) { --cantidad: 1; }
-.producto:has([value="2"]:checked) { --cantidad: 2; }
-.producto:has([value="3"]:checked) { --cantidad: 3; }
-#pedido:has(#delivery:checked) .entrega { counter-increment: total 10; }
-.unidades::after { content: counter(unidades); }
-.total::after { content: "S/ " counter(total); }
-
-/* 5. Sin movimiento para quien lo prefiere así */
+/* 4. Sin movimiento para quien lo prefiere así */
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
 }

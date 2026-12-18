@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Sora:wght@700&amp;display=swap">
   <link rel="stylesheet" href="estilos.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -98,7 +99,7 @@
         <h3 id="titulo-jarabes">Jarabes</h3>
         <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
           <li class="col">
-            <article class="card producto h-100" style="--precio: 15">
+            <article class="card producto h-100" data-precio="15">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jarabe.jpg" width="720" height="480" alt="Frasco de jarabe junto a un blíster" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Ambroxol jarabe</h4>
@@ -106,13 +107,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;15</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="ambroxol">Cantidad<span class="visually-hidden"> de Ambroxol jarabe</span></label>
-                  <select class="form-select w-auto" id="ambroxol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="ambroxol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 9">
+            <article class="card producto h-100" data-precio="9">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/cucharada.jpg" width="720" height="539" alt="Cucharada de jarabe junto a su frasco" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Paracetamol jarabe</h4>
@@ -120,13 +121,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;9</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="paracetamol-jarabe">Cantidad<span class="visually-hidden"> de Paracetamol jarabe</span></label>
-                  <select class="form-select w-auto" id="paracetamol-jarabe"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="paracetamol-jarabe"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 12">
+            <article class="card producto h-100" data-precio="12">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jarabe.jpg" width="720" height="480" alt="Frasco de jarabe junto a un blíster" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Loratadina jarabe</h4>
@@ -134,7 +135,7 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;12</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="loratadina">Cantidad<span class="visually-hidden"> de Loratadina jarabe</span></label>
-                  <select class="form-select w-auto" id="loratadina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="loratadina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
@@ -145,7 +146,7 @@
         <h3 id="titulo-pastillas">Pastillas</h3>
         <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
           <li class="col">
-            <article class="card producto h-100" style="--precio: 13">
+            <article class="card producto h-100" data-precio="13">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/blisteres.jpg" width="720" height="480" alt="Blísteres de tabletas" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Paracetamol 500 mg</h4>
@@ -153,13 +154,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;13</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="paracetamol">Cantidad<span class="visually-hidden"> de Paracetamol 500 mg</span></label>
-                  <select class="form-select w-auto" id="paracetamol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="paracetamol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 18">
+            <article class="card producto h-100" data-precio="18">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/ibuprofeno.jpg" width="720" height="720" alt="Tabletas de ibuprofeno" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Ibuprofeno 400 mg</h4>
@@ -167,13 +168,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;18</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="ibuprofeno">Cantidad<span class="visually-hidden"> de Ibuprofeno 400 mg</span></label>
-                  <select class="form-select w-auto" id="ibuprofeno"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="ibuprofeno"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 16">
+            <article class="card producto h-100" data-precio="16">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/cetirizina.jpg" width="720" height="510" alt="Blíster de cetirizina de 10 mg" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Cetirizina 10 mg</h4>
@@ -181,7 +182,7 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;16</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="cetirizina">Cantidad<span class="visually-hidden"> de Cetirizina 10 mg</span></label>
-                  <select class="form-select w-auto" id="cetirizina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="cetirizina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
@@ -192,7 +193,7 @@
         <h3 id="titulo-inyecciones">Inyecciones</h3>
         <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
           <li class="col">
-            <article class="card producto h-100" style="--precio: 45">
+            <article class="card producto h-100" data-precio="45">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/vacunas.jpg" width="720" height="479" alt="Jeringas precargadas en su bandeja" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Vacuna antigripal</h4>
@@ -200,13 +201,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;45</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="antigripal">Cantidad<span class="visually-hidden"> de Vacuna antigripal</span></label>
-                  <select class="form-select w-auto" id="antigripal"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="antigripal"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 8">
+            <article class="card producto h-100" data-precio="8">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/ampollas.jpg" width="720" height="557" alt="Bandeja con cinco ampollas" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Complejo B</h4>
@@ -214,13 +215,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;8</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="complejo-b">Cantidad<span class="visually-hidden"> de Complejo B</span></label>
-                  <select class="form-select w-auto" id="complejo-b"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="complejo-b"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 6">
+            <article class="card producto h-100" data-precio="6">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jeringa.jpg" width="600" height="400" alt="Jeringa sobre tapas de frascos" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Diclofenaco 75 mg</h4>
@@ -228,7 +229,7 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;6</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="diclofenaco">Cantidad<span class="visually-hidden"> de Diclofenaco 75 mg</span></label>
-                  <select class="form-select w-auto" id="diclofenaco"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="diclofenaco"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
@@ -239,7 +240,7 @@
         <h3 id="titulo-cremas">Cremas</h3>
         <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
           <li class="col">
-            <article class="card producto h-100" style="--precio: 50">
+            <article class="card producto h-100" data-precio="50">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/protector.jpg" width="475" height="720" alt="Frasco de protector solar FPS 50" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Protector solar FPS 50</h4>
@@ -247,13 +248,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;50</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="protector">Cantidad<span class="visually-hidden"> de Protector solar FPS 50</span></label>
-                  <select class="form-select w-auto" id="protector"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="protector"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 11">
+            <article class="card producto h-100" data-precio="11">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/clotrimazol.jpg" width="720" height="426" alt="Tubo y caja de crema con clotrimazol" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Clotrimazol 1 %</h4>
@@ -261,13 +262,13 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;11</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="clotrimazol">Cantidad<span class="visually-hidden"> de Clotrimazol 1 %</span></label>
-                  <select class="form-select w-auto" id="clotrimazol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="clotrimazol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
           </li>
           <li class="col">
-            <article class="card producto h-100" style="--precio: 24">
+            <article class="card producto h-100" data-precio="24">
               <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/crema.jpg" width="720" height="480" alt="Manos aplicándose crema" loading="lazy"></div>
               <div class="card-body d-flex flex-column">
                 <h4 class="h6 mb-1">Crema hidratante</h4>
@@ -275,7 +276,7 @@
                 <p class="fs-5 fw-bold mb-3">S/&nbsp;24</p>
                 <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
                   <label for="hidratante">Cantidad<span class="visually-hidden"> de Crema hidratante</span></label>
-                  <select class="form-select w-auto" id="hidratante"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
+                  <select class="form-select w-auto" autocomplete="off" id="hidratante"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
                 </div>
               </div>
             </article>
@@ -285,8 +286,8 @@
 
       <!-- Barra que acompaña al catálogo -->
       <p class="barra sticky-bottom d-flex align-items-center gap-3 rounded-top-3 px-3 py-2 mb-0">
-        <span class="me-auto"><span class="unidades"></span> en tu pedido</span>
-        <strong class="total fs-5"></strong>
+        <span class="me-auto">Total de tu pedido</span>
+        <strong class="total fs-5" role="status">S/ 0</strong>
         <a class="btn btn-warning" href="#pedido">Ver pedido</a>
       </p>
     </section>
@@ -302,8 +303,7 @@
               <p class="form-check mb-2"><input class="form-check-input" type="radio" name="entrega" id="recojo" checked> <label class="form-check-label" for="recojo">Recojo en tienda, sin costo</label></p>
               <p class="form-check"><input class="form-check-input" type="radio" name="entrega" id="delivery"> <label class="form-check-label" for="delivery">Delivery, S/&nbsp;10</label></p>
             </fieldset>
-            <p class="d-flex justify-content-between mb-1"><span>Productos</span> <span class="unidades"></span></p>
-            <p class="d-flex justify-content-between align-items-baseline"><span>Total</span> <strong class="total fs-3"></strong></p>
+            <p class="d-flex justify-content-between align-items-baseline"><span>Total</span> <strong class="total fs-3">S/ 0</strong></p>
             <details>
               <summary class="btn btn-warning btn-lg w-100">Finalizar compra</summary>
               <p class="alert alert-success mt-3 mb-0"><strong>Esto es una demostración.</strong> No se registró ningún pedido ni cobro.</p>
