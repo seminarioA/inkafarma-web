@@ -6,8 +6,8 @@ Sitio web adaptable con HTML, CSS y Bootstrap 5.3.3, con un JavaScript breve par
 
 - Sitio publicado: <https://seminarioa.github.io/inkafarma-web/>
 - `index.html`: portada, catálogo, pedido, locales e información
-- `perfil.html`: Mi perfil, compras e historial
+- `perfil.html`: Mi perfil y compras
 - `estilos.css`: fuentes, transiciones y 5 animaciones (`aparecer`, `pulso`, `agitar`, `resaltar` y `desplegar`)
 - `script.js`: calcula el total del pedido
 
-Los créditos de las fotos están en la sección «Información legal» del sitio.
+Los créditos de las fotos están en la sección «Información» del sitio.

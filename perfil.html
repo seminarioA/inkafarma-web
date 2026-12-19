@@ -3,313 +3,141 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Edita tus datos personales, alergias, preferencias y avisos de tu cuenta Inkafarma.">
+  <meta name="description" content="Edita tus datos personales, alergias y avisos de tu cuenta Inkafarma.">
   <meta name="author" content="Alejandro Seminario">
   <meta name="robots" content="noindex">
   <title>Mi perfil | Mi cuenta | Inkafarma</title>
-  <!-- Bootstrap 5.3.3 (solo CSS), fuentes personalizadas y estilos propios -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Sora:wght@700&amp;display=swap">
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-
-  <!-- Enlace de salto: permite a usuarios de teclado o lector de pantalla ir directo al contenido -->
   <a class="salto text-bg-warning" href="#contenido">Saltar al contenido principal</a>
 
-  <!-- CABECERA GLOBAL -->
+  <!-- CABECERA Y MENÚ -->
   <header class="cabecera">
-    <div class="container-xl d-flex flex-wrap align-items-center gap-3 py-2">
-      <a class="marca d-inline-flex align-items-center gap-2 fs-4 text-decoration-none" href="index.html" aria-label="Inkafarma, ir a la página de inicio">
+    <div class="container-xl d-flex align-items-center justify-content-between py-2">
+      <a class="marca d-inline-flex align-items-center gap-2 fs-4 text-decoration-none" href="index.html">
         <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
-        <circle cx="22" cy="22" r="21" fill="#00a65a" stroke="#ffffff" stroke-width="2"/>
-        <path d="M17 7h10v10h10v10H27v10H17V27H7V17h10z" fill="#ffe600"/>
-        <path d="M19 12h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="#e3262f"/>
-      </svg>
+          <circle cx="22" cy="22" r="21" fill="#00a65a" stroke="#ffffff" stroke-width="2"/>
+          <path d="M17 7h10v10h10v10H27v10H17V27H7V17h10z" fill="#ffe600"/>
+          <path d="M19 12h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="#e3262f"/>
+        </svg>
         Inkafarma
       </a>
-
-      <form class="input-group col-12 col-md order-last order-md-0" action="index.html#catalogo" method="get" role="search">
-        <label class="visually-hidden" for="buscar">Buscar en el catálogo</label>
-        <input class="form-control" type="search" id="buscar" name="q" placeholder="Buscar medicamentos, marcas…">
-        <button class="btn btn-warning" type="submit">Buscar</button>
-      </form>
-
-      <p class="d-none d-lg-block mb-0 ms-auto">Hola, <strong>Alejandro</strong></p>
-      <a class="btn btn-outline-light ms-auto ms-lg-0" href="index.html">Cerrar sesión</a>
+      <p class="mb-0">Hola, <strong>Alejandro</strong></p>
     </div>
-
-    <!-- MENÚ PRINCIPAL -->
     <nav class="menu" aria-label="Principal">
-      <div class="container-xl">
-        <ul class="nav">
-          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#catalogo">Catálogo</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#locales">Locales</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#informacion">Información</a></li>
-          <li class="nav-item"><a class="nav-link" href="perfil.html" aria-current="page">Mi cuenta</a></li>
-          <li class="nav-item ms-md-auto"><a class="nav-link enlace-carrito" href="index.html#pedido"><svg width="20" height="20" viewBox="0 0 576 512" fill="#ffffff" aria-hidden="true" focusable="false"><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg> Carrito</a></li>
-        </ul>
-      </div>
+      <ul class="nav container-xl">
+        <li><a class="nav-link" href="index.html">Inicio</a></li>
+        <li><a class="nav-link" href="index.html#catalogo">Catálogo</a></li>
+        <li><a class="nav-link" href="index.html#locales">Locales</a></li>
+        <li><a class="nav-link" href="index.html#informacion">Información</a></li>
+        <li><a class="nav-link" href="perfil.html" aria-current="page">Mi cuenta</a></li>
+        <li class="ms-md-auto"><a class="nav-link enlace-carrito" href="index.html#pedido">
+          <svg width="20" height="20" viewBox="0 0 576 512" fill="#ffffff" aria-hidden="true" focusable="false"><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg> Carrito</a></li>
+      </ul>
     </nav>
   </header>
 
-  <!-- MIGAS DE PAN -->
   <nav class="container-xl pt-3" aria-label="Migas de pan">
-    <ol class="breadcrumb mb-0">
+    <ol class="breadcrumb">
       <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
-      <li class="breadcrumb-item"><a href="perfil.html">Mi cuenta</a></li>
       <li class="breadcrumb-item active" aria-current="page">Mi perfil</li>
     </ol>
   </nav>
 
-  <div class="container-xl py-4">
+  <div class="container-xl">
     <div class="row g-4">
-      <!-- SUBMENÚ DE LA SECCIÓN MI CUENTA -->
-      <aside class="col-lg-3" aria-labelledby="titulo-cuenta">
-        <div class="card card-body">
-          <h2 id="titulo-cuenta" class="h6">Mi cuenta</h2>
-          <nav aria-label="Secciones de Mi cuenta">
-            <ul class="nav nav-pills flex-column">
-              <li><a class="nav-link active" href="perfil.html" aria-current="page">Mi perfil</a></li>
-              <li><a class="nav-link" href="#compras">Mis compras <mark class="badge text-bg-warning">3 activas</mark></a></li>
-              <li><a class="nav-link" href="#historial">Historial</a></li>
-            </ul>
-          </nav>
-        </div>
-      </aside>
+      <!-- FORMULARIO -->
+      <main class="col-lg-8" id="contenido">
+        <h1>Mi perfil</h1>
+        <p>Los campos con <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr> son obligatorios. Es una demostración: los cambios no se guardan.</p>
 
-      <!-- CONTENIDO PRINCIPAL -->
-      <main id="contenido" class="col-lg-6">
-          <h1>Mi perfil</h1>
-          <p>Los campos marcados con <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr> son obligatorios. Es una demostración: los cambios no se guardan.</p>
-
-          <!-- FORMULARIO AGRUPADO CON FIELDSET -->
-          <!-- Los datos personales no llevan name a propósito: el sitio es estático y así no viajan en la URL -->
-          <form action="perfil.html#guardado" method="get">
-
-            <fieldset class="border rounded-3 px-3 pb-3 mb-4">
-              <legend class="float-none w-auto px-2 fs-6">Datos personales</legend>
-              <div class="row g-3">
-
-              <p class="mb-0 col-12">
-                <!-- Cada label está unido a su campo con for / id -->
-                <label class="form-label" for="nombre">Nombre completo <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr></label>
-                <input class="form-control" type="text" id="nombre" value="Alejandro Valentino Seminario Medina"
-                       autocomplete="name" required maxlength="100">
-              </p>
-
-              <p class="mb-0 col-md-6">
-                <label class="form-label" for="correo">Correo electrónico <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr></label>
-                <input class="form-control" type="email" id="correo" value="alejandro@correo.com"
-                       autocomplete="email" required>
-              </p>
-
-              <p class="mb-0 col-md-6">
-                <label class="form-label" for="celular">Celular</label>
-                <input class="form-control" type="tel" id="celular" placeholder="+51 9__ ___ ___"
-                       autocomplete="tel" pattern="(\+?51 ?)?9[0-9 ]{8,10}" title="Celular de 9 dígitos que empieza en 9" aria-describedby="ayuda-celular">
-                <small class="form-text" id="ayuda-celular">Solo para avisos por SMS.</small>
-              </p>
-
-              <p class="mb-0 col-md-4">
-                <label class="form-label" for="peso">Peso</label>
-                <span class="input-group">
-                  <input class="form-control" type="number" id="peso" value="70" min="1" max="300" step="0.1"
-                       inputmode="decimal" aria-describedby="ayuda-peso">
-                  <span class="input-group-text">kg</span>
-                </span>
-                <small class="form-text" id="ayuda-peso">Para la dosificación sugerida.</small>
-              </p>
-
-              <p class="mb-0 col-md-8">
-                <label class="form-label" for="alergias">Alergias a medicamentos</label>
-                <input class="form-control" type="text" id="alergias" value="Corticoides"
-                       list="lista-alergias" aria-describedby="ayuda-alergias">
-                <small class="form-text" id="ayuda-alergias">Se mostrará una alerta al comprar productos con este componente.</small>
-                <datalist id="lista-alergias">
-                  <option value="Penicilina">
-                  <option value="Corticoides">
-                  <option value="Ácido acetilsalicílico">
-                  <option value="Ibuprofeno">
-                  <option value="Sulfonamidas">
-                </datalist>
-              </p>
-
-              <p class="mb-0 col-12">
-                <label class="form-label" for="notas">Notas para el farmacéutico</label>
-                <textarea class="form-control" id="notas" rows="3" maxlength="300"
-                          aria-describedby="ayuda-notas">Prefiero presentaciones en jarabe cuando estén disponibles.</textarea>
-                <small class="form-text" id="ayuda-notas">Máximo 300 caracteres.</small>
-              </p>
-              </div>
-            </fieldset>
-
-            <fieldset class="border rounded-3 px-3 pb-3 mb-4">
-              <legend class="float-none w-auto px-2 fs-6">Preferencias</legend>
-              <div class="row g-3">
-
-              <p class="mb-0 col-md-6">
-                <!-- Listas desplegables -->
-                <label class="form-label" for="idioma">Idioma</label>
-                <select class="form-select" id="idioma">
-                  <option value="es" selected>Español</option>
-                  <option value="qu">Quechua</option>
-                  <option value="en">English</option>
-                </select>
-              </p>
-
-              <p class="mb-0 col-md-6">
-                <label class="form-label" for="tema">Tema de color</label>
-                <select class="form-select" id="tema">
-                  <option value="sistema" selected>Según el sistema</option>
-                  <option value="claro">Claro</option>
-                  <option value="oscuro">Oscuro</option>
-                </select>
-              </p>
-              </div>
-            </fieldset>
-
-            <div class="row g-3 mb-4">
-            <div class="col-md-6">
-            <fieldset class="border rounded-3 px-3 pb-3 mb-4 h-100">
-              <legend class="float-none w-auto px-2 fs-6">Seguridad y avisos</legend>
-              <!-- Casillas: opciones independientes -->
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="checkbox" id="dos-pasos" checked>
-                <label class="form-check-label" for="dos-pasos">Autenticación en 2 pasos</label>
-              </p>
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="checkbox" id="aviso-correo" checked>
-                <label class="form-check-label" for="aviso-correo">Avisos por correo</label>
-              </p>
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="checkbox" id="aviso-sms">
-                <label class="form-check-label" for="aviso-sms">Avisos por SMS</label>
-              </p>
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="checkbox" id="publicidad">
-                <label class="form-check-label" for="publicidad">Recibir ofertas y publicidad</label>
-              </p>
-            </fieldset>
-            </div>
-
-            <div class="col-md-6">
-            <fieldset class="border rounded-3 px-3 pb-3 mb-4 h-100">
-              <legend class="float-none w-auto px-2 fs-6">Tipo de cliente</legend>
-              <!-- Botones de radio: una sola opción, mismo name -->
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="radio" id="cliente-ocasional" name="tipo_cliente" value="ocasional">
-                <label class="form-check-label" for="cliente-ocasional"><strong>Ocasional</strong>: compra a veces</label>
-              </p>
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="radio" id="cliente-ahorrador" name="tipo_cliente" value="ahorrador" checked>
-                <label class="form-check-label" for="cliente-ahorrador"><strong>Ahorrador</strong>: busco ofertas</label>
-              </p>
-              <p class="form-check mb-2">
-                <input class="form-check-input" type="radio" id="cliente-mayor" name="tipo_cliente" value="mayor">
-                <label class="form-check-label" for="cliente-mayor"><strong>Por mayor</strong>: boticas y clínicas</label>
-              </p>
-            </fieldset>
-            </div>
-            </div>
-
-            <!-- Acciones del formulario -->
-            <p>
-              <button class="btn btn-warning btn-lg" type="submit">Guardar cambios</button>
-              <button class="btn btn-outline-secondary btn-lg" type="reset">Cancelar</button>
+        <!-- Los datos personales no llevan name para que no viajen en la URL -->
+        <form action="perfil.html#guardado">
+          <fieldset class="row border rounded-3 p-2 mx-0 mb-4">
+            <legend class="float-none w-auto px-2 fs-6">Datos personales</legend>
+            <p class="col-12">
+              <label class="form-label" for="nombre">Nombre completo <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr></label>
+              <input class="form-control" type="text" id="nombre" value="Alejandro Valentino Seminario Medina" autocomplete="name" required>
             </p>
-            <p class="aviso alert alert-success mt-3 mb-0" id="guardado" role="status"><strong>Formulario correcto.</strong> Es una demostración: tus datos no se guardaron ni se enviaron.</p>
-          </form>
+            <p class="col-md-6">
+              <label class="form-label" for="correo">Correo electrónico <abbr class="text-danger text-decoration-none" title="obligatorio">*</abbr></label>
+              <input class="form-control" type="email" id="correo" value="alejandro@correo.com" autocomplete="email" required>
+            </p>
+            <p class="col-md-6">
+              <label class="form-label" for="celular">Celular</label>
+              <input class="form-control" type="tel" id="celular" autocomplete="tel" pattern="9[0-9]{8}" aria-describedby="ayuda-celular">
+              <small class="form-text" id="ayuda-celular">Nueve dígitos, empieza en 9.</small>
+            </p>
+            <p class="col-md-4">
+              <label class="form-label" for="peso">Peso (kg)</label>
+              <input class="form-control" type="number" id="peso" value="70" min="1" max="300">
+            </p>
+            <p class="col-md-8">
+              <label class="form-label" for="alergias">Alergias a medicamentos</label>
+              <input class="form-control" type="text" id="alergias" value="Corticoides">
+            </p>
+            <p class="col-12">
+              <label class="form-label" for="notas">Notas para el farmacéutico</label>
+              <textarea class="form-control" id="notas" rows="2" maxlength="300">Prefiero presentaciones en jarabe cuando estén disponibles.</textarea>
+            </p>
+          </fieldset>
 
-        <!-- MIS COMPRAS E HISTORIAL (pedidos de ejemplo) -->
-        <section class="card card-body my-4" id="compras" aria-labelledby="titulo-activas">
-          <h2 id="titulo-activas" class="h4">Mis compras activas</h2>
-          <div class="table-responsive" tabindex="0" role="region" aria-label="Compras activas">
-            <table class="table align-middle">
-              <caption class="visually-hidden">Compras activas</caption>
-              <thead><tr><th scope="col">Pedido</th><th scope="col">Fecha</th><th scope="col">Estado</th><th scope="col" class="text-end">Total</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">1043</th><td><time datetime="2026-12-16">16 dic. 2026</time></td><td>En preparación</td><td class="text-end">S/&nbsp;63</td></tr>
-                <tr><th scope="row">1041</th><td><time datetime="2026-12-15">15 dic. 2026</time></td><td>En camino</td><td class="text-end">S/&nbsp;34</td></tr>
-                <tr><th scope="row">1038</th><td><time datetime="2026-12-14">14 dic. 2026</time></td><td>Listo para recoger en Lima</td><td class="text-end">S/&nbsp;45</td></tr>
-              </tbody>
-            </table>
+          <div class="row">
+            <div class="col-md-6"><fieldset class="border rounded-3 p-3 mb-4">
+              <legend class="float-none w-auto px-2 fs-6">Seguridad y avisos</legend>
+              <p class="form-check"><input class="form-check-input" type="checkbox" id="dos-pasos" checked> <label for="dos-pasos">Autenticación en 2 pasos</label></p>
+              <p class="form-check"><input class="form-check-input" type="checkbox" id="aviso-correo" checked> <label for="aviso-correo">Avisos por correo</label></p>
+              <p class="form-check"><input class="form-check-input" type="checkbox" id="publicidad"> <label for="publicidad">Recibir ofertas y publicidad</label></p>
+            </fieldset></div>
+            <div class="col-md-6"><fieldset class="border rounded-3 p-3 mb-4">
+              <legend class="float-none w-auto px-2 fs-6">Tipo de cliente</legend>
+              <p class="form-check"><input class="form-check-input" type="radio" id="ocasional" name="tipo"> <label for="ocasional">Ocasional: compra a veces</label></p>
+              <p class="form-check"><input class="form-check-input" type="radio" id="ahorrador" name="tipo" checked> <label for="ahorrador">Ahorrador: busco ofertas</label></p>
+              <p class="form-check"><input class="form-check-input" type="radio" id="mayor" name="tipo"> <label for="mayor">Por mayor: boticas y clínicas</label></p>
+            </fieldset></div>
           </div>
-        </section>
-        <section class="card card-body" id="historial" aria-labelledby="titulo-historial">
-          <h2 id="titulo-historial" class="h4">Historial</h2>
-          <div class="table-responsive" tabindex="0" role="region" aria-label="Historial de compras">
-            <table class="table align-middle">
-              <caption class="visually-hidden">Historial de compras</caption>
-              <thead><tr><th scope="col">Pedido</th><th scope="col">Fecha</th><th scope="col">Estado</th><th scope="col" class="text-end">Total</th></tr></thead>
-              <tbody>
-                <tr><th scope="row">1012</th><td><time datetime="2026-11-20">20 nov. 2026</time></td><td>Entregado</td><td class="text-end">S/&nbsp;50</td></tr>
-                <tr><th scope="row">0987</th><td><time datetime="2026-10-08">8 oct. 2026</time></td><td>Entregado</td><td class="text-end">S/&nbsp;27</td></tr>
-                <tr><th scope="row">0954</th><td><time datetime="2026-09-02">2 sept. 2026</time></td><td>Cancelado</td><td class="text-end">S/&nbsp;18</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
+
+          <button class="btn btn-warning btn-lg" type="submit">Guardar cambios</button>
+          <button class="btn btn-outline-secondary btn-lg" type="reset">Cancelar</button>
+          <p class="aviso alert alert-success mt-3" id="guardado" role="status">Formulario correcto. Es una demostración: tus datos no se guardaron.</p>
+        </form>
       </main>
 
-      <!-- CONTENIDO COMPLEMENTARIO: FOTO Y ZONA DE RIESGO -->
-      <aside class="col-lg-3" aria-label="Foto de perfil y opciones de la cuenta">
-        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-1 g-4">
-          <div class="col">
-            <section class="card card-body h-100" aria-labelledby="titulo-foto">
-              <h2 id="titulo-foto" class="h6">Foto de perfil</h2>
-              <figure class="text-center">
-                <svg width="100" height="100" viewBox="0 0 100 100" role="img" aria-labelledby="avatar-titulo">
-          <title id="avatar-titulo">Iniciales de Alejandro Seminario</title>
-          <circle cx="50" cy="50" r="48" fill="#e3f4ec" stroke="#0b6e4f" stroke-width="3"/>
-          <text x="50" y="62" font-family="Arial, sans-serif" font-size="34" font-weight="bold"
-                text-anchor="middle" fill="#0b6e4f">AS</text>
-        </svg>
-                <figcaption class="mt-2">Alejandro Seminario</figcaption>
-              </figure>
-              <form action="perfil.html#foto-lista" method="get">
-                <label class="form-label" for="foto">Cambiar foto</label>
-                <input class="form-control" type="file" id="foto" accept="image/jpeg, image/png" required
-                       aria-describedby="ayuda-foto">
-                <small class="form-text" id="ayuda-foto">JPG o PNG, máximo 2 MB.</small>
-                <button class="btn btn-outline-success w-100 mt-2" type="submit">Subir foto</button>
-                <p class="aviso alert alert-success mt-3 mb-0" id="foto-lista" role="status">Es una demostración: la foto no se subió.</p>
-              </form>
-            </section>
+      <!-- COMPRAS Y ZONA DE RIESGO -->
+      <aside class="col-lg-4" aria-label="Opciones de la cuenta">
+        <section class="card card-body mb-4">
+          <h2 class="h5">Mis compras</h2>
+          <table class="table mb-0">
+            <caption class="visually-hidden">Pedidos de ejemplo</caption>
+            <thead><tr><th scope="col">Pedido</th><th scope="col">Estado</th><th scope="col">Total</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">1043</th><td>En camino</td><td>S/&nbsp;63</td></tr>
+              <tr><th scope="row">1041</th><td>En preparación</td><td>S/&nbsp;34</td></tr>
+              <tr><th scope="row">1012</th><td>Entregado</td><td>S/&nbsp;50</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="card card-body border-danger">
+          <h2 class="h5 text-danger">Zona de riesgo</h2>
+          <p>Borra tu cuenta y tu historial. <strong>Esta acción no se puede deshacer.</strong></p>
+          <button class="btn btn-outline-danger" type="button" popovertarget="confirmar">Eliminar mi cuenta</button>
+          <div class="ventana border rounded-3 p-4" id="confirmar" popover role="dialog" aria-labelledby="titulo-confirmar">
+            <h3 class="h5" id="titulo-confirmar">¿Eliminar tu cuenta?</h3>
+            <p>Es una demostración: aquí no se borra nada.</p>
+            <button class="btn btn-outline-secondary" type="button" popovertarget="confirmar">Cerrar</button>
           </div>
-          <div class="col">
-            <section class="card card-body border-danger h-100" aria-labelledby="titulo-riesgo">
-              <h2 id="titulo-riesgo" class="h6 text-danger">Zona de riesgo</h2>
-              <p>Borra tu cuenta y tu historial. <strong>Esta acción no se puede deshacer.</strong></p>
-              <button class="btn btn-outline-danger" type="button" popovertarget="confirmar">Eliminar mi cuenta</button>
-              <div class="ventana border rounded-3 p-4" id="confirmar" popover role="dialog" aria-labelledby="titulo-confirmar">
-                <h3 class="h5" id="titulo-confirmar">¿Eliminar tu cuenta?</h3>
-                <p>Perderías tu perfil y tu historial de compras. Como es una demostración, aquí no se borra nada.</p>
-                <button class="btn btn-outline-secondary" type="button" popovertarget="confirmar" popovertargetaction="hide">Cerrar</button>
-              </div>
-            </section>
-          </div>
-        </div>
+        </section>
       </aside>
     </div>
   </div>
 
-  <!-- PIE DE PÁGINA GLOBAL -->
-  <footer class="pie mt-5">
-    <div class="container-xl py-4">
-      <nav aria-label="Enlaces legales">
-        <ul class="list-unstyled d-flex flex-wrap column-gap-4 row-gap-2 mb-3">
-          <li><a href="index.html#terminos">Términos y condiciones</a></li>
-          <li><a href="index.html#legal">Información legal</a></li>
-          <li><a href="index.html#contacto">Contáctanos</a></li>
-        </ul>
-      </nav>
-      <p class="mb-0"><small>&copy; <time datetime="2026">2026</time> Inkafarma · Proyecto académico de Desarrollo Web (IDAT), no es el sitio oficial. Iconos: <a href="https://fontawesome.com">Font Awesome Free</a> (CC BY 4.0).</small></p>
-    </div>
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie mt-5 py-4">
+    <p class="container-xl mb-0"><small>&copy; 2026 Inkafarma · Proyecto académico de Desarrollo Web (IDAT), no es el sitio oficial.</small></p>
   </footer>
-
 </body>
 </html>

@@ -3,424 +3,148 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Elige jarabes, pastillas, inyecciones y cremas, calcula tu pedido y ubica tu sede más cercana.">
+  <meta name="description" content="Elige tus productos, calcula tu pedido y ubica tu sede de Inkafarma.">
   <meta name="author" content="Alejandro Seminario">
   <meta name="robots" content="noindex">
   <title>Inicio | Inkafarma</title>
-  <!-- Bootstrap 5.3.3 (solo CSS), fuentes personalizadas y estilos propios -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Sora:wght@700&amp;display=swap">
   <link rel="stylesheet" href="estilos.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-
-  <!-- Enlace de salto: permite a usuarios de teclado o lector de pantalla ir directo al contenido -->
   <a class="salto text-bg-warning" href="#contenido">Saltar al contenido principal</a>
 
-  <!-- CABECERA GLOBAL -->
+  <!-- CABECERA Y MENÚ -->
   <header class="cabecera">
-    <div class="container-xl d-flex flex-wrap align-items-center gap-3 py-2">
-      <a class="marca d-inline-flex align-items-center gap-2 fs-4 text-decoration-none" href="index.html" aria-label="Inkafarma, ir a la página de inicio">
+    <div class="container-xl d-flex align-items-center justify-content-between py-2">
+      <a class="marca d-inline-flex align-items-center gap-2 fs-4 text-decoration-none" href="index.html">
         <svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
-        <circle cx="22" cy="22" r="21" fill="#00a65a" stroke="#ffffff" stroke-width="2"/>
-        <path d="M17 7h10v10h10v10H27v10H17V27H7V17h10z" fill="#ffe600"/>
-        <path d="M19 12h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="#e3262f"/>
-      </svg>
-        Inkafarma
+          <circle cx="22" cy="22" r="21" fill="#00a65a" stroke="#ffffff" stroke-width="2"/>
+          <path d="M17 7h10v10h10v10H27v10H17V27H7V17h10z" fill="#ffe600"/>
+          <path d="M19 12h6v7h7v6h-7v7h-6v-7h-7v-6h7z" fill="#e3262f"/>
+        </svg> Inkafarma
       </a>
-
-      <form class="input-group col-12 col-md order-last order-md-0" action="index.html#catalogo" method="get" role="search">
-        <label class="visually-hidden" for="buscar">Buscar en el catálogo</label>
-        <input class="form-control" type="search" id="buscar" name="q" placeholder="Buscar medicamentos, marcas…">
-        <button class="btn btn-warning" type="submit">Buscar</button>
-      </form>
-
-      <p class="d-none d-lg-block mb-0 ms-auto">Hola, <strong>Alejandro</strong></p>
-      <a class="btn btn-outline-light ms-auto ms-lg-0" href="index.html">Cerrar sesión</a>
+      <p class="mb-0">Hola, <strong>Alejandro</strong></p>
     </div>
-
-    <!-- MENÚ PRINCIPAL -->
     <nav class="menu" aria-label="Principal">
-      <div class="container-xl">
-        <ul class="nav">
-          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#catalogo">Catálogo</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#locales">Locales</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#informacion">Información</a></li>
-          <li class="nav-item"><a class="nav-link" href="perfil.html">Mi cuenta</a></li>
-          <li class="nav-item ms-md-auto"><a class="nav-link enlace-carrito" href="index.html#pedido"><svg width="20" height="20" viewBox="0 0 576 512" fill="#ffffff" aria-hidden="true" focusable="false"><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg> Carrito</a></li>
-        </ul>
-      </div>
+      <ul class="nav container-xl">
+        <li><a class="nav-link" href="index.html" aria-current="page">Inicio</a></li>
+        <li><a class="nav-link" href="index.html#catalogo">Catálogo</a></li>
+        <li><a class="nav-link" href="index.html#locales">Locales</a></li>
+        <li><a class="nav-link" href="index.html#informacion">Información</a></li>
+        <li><a class="nav-link" href="perfil.html">Mi cuenta</a></li>
+        <li class="ms-md-auto"><a class="nav-link enlace-carrito" href="index.html#pedido">
+          <svg width="20" height="20" viewBox="0 0 576 512" fill="#ffffff" aria-hidden="true" focusable="false"><path d="M0 24C0 10.7 10.7 0 24 0L69.5 0c22 0 41.5 12.8 50.6 32l411 0c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3l-288.5 0 5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5L488 336c13.3 0 24 10.7 24 24s-10.7 24-24 24l-288.3 0c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5L24 48C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg> Carrito</a></li>
+      </ul>
     </nav>
   </header>
 
-  <!-- CONTENIDO PRINCIPAL -->
   <main id="contenido">
-
     <!-- PORTADA -->
     <section class="portada py-5">
-      <div class="container-xl">
-        <div class="row align-items-center g-4">
-          <div class="col-lg-6 aparece">
-            <h1 class="display-5 fw-bold">¿Qué necesitas hoy, Alejandro?</h1>
-            <p class="fs-5">Elige una categoría, arma tu pedido y recógelo en Lima, Piura o Arequipa.</p>
-            <div class="d-flex flex-wrap gap-2">
-              <a class="btn btn-warning btn-lg" href="#catalogo">Ver el catálogo</a>
-              <a class="btn btn-outline-light btn-lg" href="#locales">Ubicar una sede</a>
-            </div>
-          </div>
-          <nav class="col-lg-6 aparece" aria-label="Categorías del catálogo">
-            <ul class="row row-cols-2 g-3 list-unstyled mb-0">
-              <li class="col"><a class="card h-100 text-decoration-none fw-semibold" href="#jarabes"><div class="ratio ratio-21x9"><img class="card-img-top object-fit-cover" src="img/jarabe.jpg" width="720" height="480" alt=""></div><span class="p-3">Jarabes</span></a></li>
-              <li class="col"><a class="card h-100 text-decoration-none fw-semibold" href="#pastillas"><div class="ratio ratio-21x9"><img class="card-img-top object-fit-cover" src="img/blisteres.jpg" width="720" height="480" alt=""></div><span class="p-3">Pastillas</span></a></li>
-              <li class="col"><a class="card h-100 text-decoration-none fw-semibold" href="#inyecciones"><div class="ratio ratio-21x9"><img class="card-img-top object-fit-cover" src="img/vacunas.jpg" width="720" height="479" alt=""></div><span class="p-3">Inyecciones</span></a></li>
-              <li class="col"><a class="card h-100 text-decoration-none fw-semibold" href="#cremas"><div class="ratio ratio-21x9"><img class="card-img-top object-fit-cover" src="img/protector.jpg" width="475" height="720" alt=""></div><span class="p-3">Cremas</span></a></li>
-            </ul>
-          </nav>
-        </div>
+      <div class="container-xl aparece">
+        <h1 class="display-5 fw-bold">¿Qué necesitas hoy, Alejandro?</h1>
+        <p class="fs-5">Arma tu pedido y recógelo en Lima, Piura o Arequipa.</p>
+        <a class="btn btn-warning btn-lg" href="#catalogo">Ver el catálogo</a>
+        <a class="btn btn-outline-light btn-lg" href="#locales">Ubicar una sede</a>
       </div>
     </section>
-
     <!-- CATÁLOGO -->
-    <section class="container-xl py-5" id="catalogo" aria-labelledby="titulo-catalogo">
-      <h2 id="titulo-catalogo">Catálogo</h2>
-      <p>Elige cantidades y el total se actualiza solo. Precios y fotos son referenciales; la búsqueda por texto aún no está disponible.</p>
-      <nav class="d-flex flex-wrap gap-2 mb-4" aria-label="Ir a una categoría">
-        <a class="btn btn-outline-success" href="#jarabes">Jarabes</a>
-        <a class="btn btn-outline-success" href="#pastillas">Pastillas</a>
-        <a class="btn btn-outline-success" href="#inyecciones">Inyecciones</a>
-        <a class="btn btn-outline-success" href="#cremas">Cremas</a>
-      </nav>
-
-      <section class="mb-5" id="jarabes" aria-labelledby="titulo-jarabes">
-        <h3 id="titulo-jarabes">Jarabes</h3>
-        <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
-          <li class="col">
-            <article class="card producto h-100" data-precio="15">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jarabe.jpg" width="720" height="480" alt="Frasco de jarabe junto a un blíster" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Ambroxol jarabe</h4>
-                <p class="form-text mt-0 mb-2">Frasco de 120 ml</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;15</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="ambroxol">Cantidad<span class="visually-hidden"> de Ambroxol jarabe</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="ambroxol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="9">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/cucharada.jpg" width="720" height="539" alt="Cucharada de jarabe junto a su frasco" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Paracetamol jarabe</h4>
-                <p class="form-text mt-0 mb-2">Frasco de 60 ml</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;9</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="paracetamol-jarabe">Cantidad<span class="visually-hidden"> de Paracetamol jarabe</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="paracetamol-jarabe"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="12">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jarabe.jpg" width="720" height="480" alt="Frasco de jarabe junto a un blíster" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Loratadina jarabe</h4>
-                <p class="form-text mt-0 mb-2">Frasco de 60 ml</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;12</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="loratadina">Cantidad<span class="visually-hidden"> de Loratadina jarabe</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="loratadina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
-      <section class="mb-5" id="pastillas" aria-labelledby="titulo-pastillas">
-        <h3 id="titulo-pastillas">Pastillas</h3>
-        <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
-          <li class="col">
-            <article class="card producto h-100" data-precio="13">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/blisteres.jpg" width="720" height="480" alt="Blísteres de tabletas" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Paracetamol 500 mg</h4>
-                <p class="form-text mt-0 mb-2">Caja de 100 tabletas</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;13</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="paracetamol">Cantidad<span class="visually-hidden"> de Paracetamol 500 mg</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="paracetamol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="18">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/ibuprofeno.jpg" width="720" height="720" alt="Tabletas de ibuprofeno" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Ibuprofeno 400 mg</h4>
-                <p class="form-text mt-0 mb-2">Caja de 50 tabletas</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;18</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="ibuprofeno">Cantidad<span class="visually-hidden"> de Ibuprofeno 400 mg</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="ibuprofeno"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="16">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/cetirizina.jpg" width="720" height="510" alt="Blíster de cetirizina de 10 mg" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Cetirizina 10 mg</h4>
-                <p class="form-text mt-0 mb-2">Caja de 30 tabletas</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;16</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="cetirizina">Cantidad<span class="visually-hidden"> de Cetirizina 10 mg</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="cetirizina"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
-      <section class="mb-5" id="inyecciones" aria-labelledby="titulo-inyecciones">
-        <h3 id="titulo-inyecciones">Inyecciones</h3>
-        <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
-          <li class="col">
-            <article class="card producto h-100" data-precio="45">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/vacunas.jpg" width="720" height="479" alt="Jeringas precargadas en su bandeja" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Vacuna antigripal</h4>
-                <p class="form-text mt-0 mb-2">Aplicación en sede · Requiere receta</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;45</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="antigripal">Cantidad<span class="visually-hidden"> de Vacuna antigripal</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="antigripal"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="8">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/ampollas.jpg" width="720" height="557" alt="Bandeja con cinco ampollas" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Complejo B</h4>
-                <p class="form-text mt-0 mb-2">Ampolla de 3 ml · Requiere receta</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;8</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="complejo-b">Cantidad<span class="visually-hidden"> de Complejo B</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="complejo-b"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="6">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/jeringa.jpg" width="600" height="400" alt="Jeringa sobre tapas de frascos" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Diclofenaco 75 mg</h4>
-                <p class="form-text mt-0 mb-2">Ampolla de 3 ml · Requiere receta</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;6</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="diclofenaco">Cantidad<span class="visually-hidden"> de Diclofenaco 75 mg</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="diclofenaco"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
-      <section class="mb-5" id="cremas" aria-labelledby="titulo-cremas">
-        <h3 id="titulo-cremas">Cremas</h3>
-        <ul class="row row-cols-2 row-cols-lg-3 g-3 list-unstyled mb-0">
-          <li class="col">
-            <article class="card producto h-100" data-precio="50">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/protector.jpg" width="475" height="720" alt="Frasco de protector solar FPS 50" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Protector solar FPS 50</h4>
-                <p class="form-text mt-0 mb-2">Tubo de 80 g</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;50</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="protector">Cantidad<span class="visually-hidden"> de Protector solar FPS 50</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="protector"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="11">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/clotrimazol.jpg" width="720" height="426" alt="Tubo y caja de crema con clotrimazol" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Clotrimazol 1 %</h4>
-                <p class="form-text mt-0 mb-2">Tubo de 20 g</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;11</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="clotrimazol">Cantidad<span class="visually-hidden"> de Clotrimazol 1 %</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="clotrimazol"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-          <li class="col">
-            <article class="card producto h-100" data-precio="24">
-              <div class="ratio ratio-4x3"><img class="card-img-top object-fit-cover" src="img/crema.jpg" width="720" height="480" alt="Manos aplicándose crema" loading="lazy"></div>
-              <div class="card-body d-flex flex-column">
-                <h4 class="h6 mb-1">Crema hidratante</h4>
-                <p class="form-text mt-0 mb-2">Frasco de 200 ml</p>
-                <p class="fs-5 fw-bold mb-3">S/&nbsp;24</p>
-                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mt-auto">
-                  <label for="hidratante">Cantidad<span class="visually-hidden"> de Crema hidratante</span></label>
-                  <select class="form-select w-auto" autocomplete="off" id="hidratante"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3">3</option></select>
-                </div>
-              </div>
-            </article>
-          </li>
-        </ul>
-      </section>
-
-      <!-- Barra que acompaña al catálogo -->
-      <p class="barra sticky-bottom d-flex align-items-center gap-3 rounded-top-3 px-3 py-2 mb-0">
-        <span class="me-auto">Total de tu pedido</span>
-        <strong class="total fs-5" role="status">S/ 0</strong>
-        <a class="btn btn-warning" href="#pedido">Ver pedido</a>
-      </p>
-    </section>
-
-    <!-- CARRITO -->
-    <section class="container-xl pb-5" id="pedido" aria-labelledby="titulo-pedido">
-      <h2 id="titulo-pedido">Tu pedido</h2>
-      <div class="row">
-        <div class="col-md-8 col-lg-5">
-          <div class="card card-body">
-            <fieldset class="entrega">
-              <legend class="fs-6">Entrega</legend>
-              <p class="form-check mb-2"><input class="form-check-input" type="radio" name="entrega" id="recojo" checked> <label class="form-check-label" for="recojo">Recojo en tienda, sin costo</label></p>
-              <p class="form-check"><input class="form-check-input" type="radio" name="entrega" id="delivery"> <label class="form-check-label" for="delivery">Delivery, S/&nbsp;10</label></p>
-            </fieldset>
-            <p class="d-flex justify-content-between align-items-baseline"><span>Total</span> <strong class="total fs-3">S/ 0</strong></p>
-            <details>
-              <summary class="btn btn-warning btn-lg w-100">Finalizar compra</summary>
-              <p class="alert alert-success mt-3 mb-0"><strong>Esto es una demostración.</strong> No se registró ningún pedido ni cobro.</p>
-            </details>
-          </div>
-        </div>
+    <section class="container-xl py-5" id="catalogo">
+      <h2>Catálogo</h2>
+      <p>Elige cantidades y el total se actualiza solo. Precios y fotos son referenciales.</p>
+      <div class="row row-cols-2 row-cols-lg-3 g-3">
+        <div class="col"><article class="card card-body producto h-100" data-precio="15">
+          <img class="object-fit-cover rounded mb-3" src="img/jarabe.jpg" height="180" alt="Frasco de jarabe junto a un blíster">
+          <h3 class="h6">Ambroxol jarabe</h3>
+          <p>Frasco de 120 ml · <strong>S/&nbsp;15</strong></p>
+          <label class="mt-auto" for="ambroxol">Cantidad<span class="visually-hidden"> de Ambroxol jarabe</span></label>
+          <select class="form-select" id="ambroxol" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
+        <div class="col"><article class="card card-body producto h-100" data-precio="13">
+          <img class="object-fit-cover rounded mb-3" src="img/blisteres.jpg" height="180" alt="Blísteres de tabletas">
+          <h3 class="h6">Paracetamol 500 mg</h3>
+          <p>100 tabletas · <strong>S/&nbsp;13</strong></p>
+          <label class="mt-auto" for="paracetamol">Cantidad<span class="visually-hidden"> de Paracetamol 500 mg</span></label>
+          <select class="form-select" id="paracetamol" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
+        <div class="col"><article class="card card-body producto h-100" data-precio="18">
+          <img class="object-fit-cover rounded mb-3" src="img/ibuprofeno.jpg" height="180" alt="Tabletas de ibuprofeno">
+          <h3 class="h6">Ibuprofeno 400 mg</h3>
+          <p>50 tabletas · <strong>S/&nbsp;18</strong></p>
+          <label class="mt-auto" for="ibuprofeno">Cantidad<span class="visually-hidden"> de Ibuprofeno 400 mg</span></label>
+          <select class="form-select" id="ibuprofeno" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
+        <div class="col"><article class="card card-body producto h-100" data-precio="45">
+          <img class="object-fit-cover rounded mb-3" src="img/vacunas.jpg" height="180" alt="Jeringas precargadas en su bandeja">
+          <h3 class="h6">Vacuna antigripal</h3>
+          <p>Con receta · <strong>S/&nbsp;45</strong></p>
+          <label class="mt-auto" for="antigripal">Cantidad<span class="visually-hidden"> de Vacuna antigripal</span></label>
+          <select class="form-select" id="antigripal" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
+        <div class="col"><article class="card card-body producto h-100" data-precio="11">
+          <img class="object-fit-cover rounded mb-3" src="img/clotrimazol.jpg" height="180" alt="Tubo y caja de crema con clotrimazol">
+          <h3 class="h6">Clotrimazol 1 %</h3>
+          <p>Crema de 20 g · <strong>S/&nbsp;11</strong></p>
+          <label class="mt-auto" for="clotrimazol">Cantidad<span class="visually-hidden"> de Clotrimazol 1 %</span></label>
+          <select class="form-select" id="clotrimazol" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
+        <div class="col"><article class="card card-body producto h-100" data-precio="50">
+          <img class="object-fit-cover rounded mb-3" src="img/protector.jpg" height="180" alt="Frasco de protector solar FPS 50">
+          <h3 class="h6">Protector solar FPS 50</h3>
+          <p>Frasco de 50 ml · <strong>S/&nbsp;50</strong></p>
+          <label class="mt-auto" for="protector">Cantidad<span class="visually-hidden"> de Protector solar FPS 50</span></label>
+          <select class="form-select" id="protector" autocomplete="off"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+        </article></div>
       </div>
     </section>
-
-    <!-- LOCALES -->
-    <section class="container-xl pb-5" id="locales" aria-labelledby="titulo-locales">
-      <h2 id="titulo-locales">Locales</h2>
-      <p>Recoge tu pedido sin costo en cualquiera de las tres sedes. Las direcciones y los teléfonos son de ejemplo.</p>
-    <ul class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3 list-unstyled mb-0">
-      <li class="col">
-        <article class="card h-100" id="lima">
-          <div class="card-body">
-            <h3 class="h5">Sede Lima</h3>
-            <address>Av. Arequipa 2450, Lince</address>
-            <dl class="mb-3">
-              <dt>Lunes a viernes</dt><dd>7:00 a. m. a 10:00 p. m.</dd>
-              <dt>Sábados</dt><dd>8:00 a. m. a 10:00 p. m.</dd>
-              <dt>Domingos</dt><dd>Cerrado</dd>
-            </dl>
-            <a class="btn btn-outline-success" href="tel:+5115550140">Llamar al (01) 555 0140</a>
-          </div>
-        </article>
-      </li>
-      <li class="col">
-        <article class="card h-100" id="piura">
-          <div class="card-body">
-            <h3 class="h5">Sede Piura</h3>
-            <address>Av. Sánchez Cerro 380</address>
-            <dl class="mb-3">
-              <dt>Lunes a viernes</dt><dd>7:30 a. m. a 9:30 p. m.</dd>
-              <dt>Sábados</dt><dd>8:00 a. m. a 9:00 p. m.</dd>
-              <dt>Domingos</dt><dd>Cerrado</dd>
-            </dl>
-            <a class="btn btn-outline-success" href="tel:+51735550141">Llamar al (073) 555 0141</a>
-          </div>
-        </article>
-      </li>
-      <li class="col">
-        <article class="card h-100" id="arequipa">
-          <div class="card-body">
-            <h3 class="h5">Sede Arequipa</h3>
-            <address>Calle Mercaderes 118, Cercado</address>
-            <dl class="mb-3">
-              <dt>Lunes a viernes</dt><dd>7:00 a. m. a 9:00 p. m.</dd>
-              <dt>Sábados</dt><dd>8:00 a. m. a 9:00 p. m.</dd>
-              <dt>Domingos</dt><dd>Cerrado</dd>
-            </dl>
-            <a class="btn btn-outline-success" href="tel:+51545550142">Llamar al (054) 555 0142</a>
-          </div>
-        </article>
-      </li>
-    </ul>
+    <!-- PEDIDO: el total lo calcula script.js -->
+    <section class="container-xl pb-5" id="pedido">
+      <h2>Tu pedido</h2>
+      <p class="form-check"><input class="form-check-input" type="radio" name="entrega" id="recojo" checked> <label for="recojo">Recojo en tienda, sin costo</label></p>
+      <p class="form-check"><input class="form-check-input" type="radio" name="entrega" id="delivery"> <label for="delivery">Delivery, S/&nbsp;10</label></p>
+      <p class="fs-4">Total: <strong class="total" role="status">S/ 0</strong></p>
+      <details>
+        <summary class="btn btn-warning btn-lg">Finalizar compra</summary>
+        <p class="alert alert-success mt-3">Es una demostración: no se registró ningún pedido ni cobro.</p>
+      </details>
     </section>
-
+    <!-- LOCALES -->
+    <section class="container-xl pb-5 table-responsive" id="locales">
+      <h2>Locales</h2>
+      <table class="table table-striped">
+        <caption>Atención de lunes a sábado. Datos de ejemplo.</caption>
+        <thead><tr><th scope="col">Sede</th><th scope="col">Dirección</th><th scope="col">Horario</th><th scope="col">Teléfono</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Lima</th><td>Av. Arequipa 2450, Lince</td><td>8:00 a. m. a 10:00 p. m.</td><td><a href="tel:+5115550140">(01) 555 0140</a></td></tr>
+          <tr><th scope="row">Piura</th><td>Av. Sánchez Cerro 380</td><td>8:00 a. m. a 9:00 p. m.</td><td><a href="tel:+51735550141">(073) 555 0141</a></td></tr>
+          <tr><th scope="row">Arequipa</th><td>Calle Mercaderes 118, Cercado</td><td>8:00 a. m. a 9:00 p. m.</td><td><a href="tel:+51545550142">(054) 555 0142</a></td></tr>
+        </tbody>
+      </table>
+    </section>
     <!-- INFORMACIÓN -->
-    <section class="container-xl" id="informacion" aria-labelledby="titulo-informacion">
-      <h2 id="titulo-informacion">Información</h2>
-        <section class="col-lg-8 mb-5" id="preguntas" aria-labelledby="titulo-preguntas">
-          <h3 id="titulo-preguntas">Preguntas frecuentes</h3>
-          <details class="border-bottom py-3" name="preguntas" open>
-            <summary class="fw-semibold">¿Puedo recoger mi pedido en tienda?</summary>
-            <p class="mt-2 mb-0">Sí, sin costo. Elige «Recojo en tienda» en <a href="#pedido">tu pedido</a> y acércate a una de las <a href="#locales">sedes</a>.</p>
-          </details>
-          <details class="border-bottom py-3" name="preguntas">
-            <summary class="fw-semibold">¿Cuánto cuesta el delivery?</summary>
-            <p class="mt-2 mb-0">La tarifa es de S/&nbsp;10 por pedido. Se suma al total cuando eliges «Delivery» en tu pedido.</p>
-          </details>
-          <details class="border-bottom py-3" name="preguntas">
-            <summary class="fw-semibold">¿Qué productos necesitan receta médica?</summary>
-            <p class="mt-2 mb-0">Los que indican «Requiere receta» en el <a href="#catalogo">catálogo</a>. Preséntala al recibir o recoger tu pedido.</p>
-          </details>
-          <details class="border-bottom py-3" name="preguntas">
-            <summary class="fw-semibold">¿Cómo actualizo mis datos?</summary>
-            <p class="mt-2 mb-0">Entra a <a href="perfil.html">Mi perfil</a>. Ahí también registras tus alergias a medicamentos.</p>
-          </details>
-        </section>
-
-        <section class="col-lg-8 mb-5" id="terminos" aria-labelledby="titulo-terminos">
-          <h3 id="titulo-terminos">Términos y condiciones</h3>
-          <p>Este sitio es una demostración. Los productos, precios, pedidos y sedes son ficticios: no se realizan ventas ni cobros.</p>
-        </section>
-
-        <section class="col-lg-8 mb-5" id="legal" aria-labelledby="titulo-legal">
-          <h3 id="titulo-legal">Información legal</h3>
-          <p>Proyecto académico del curso Desarrollo Web de IDAT. No es el sitio oficial de Inkafarma ni tiene relación comercial con la marca. Los formularios no guardan tus datos personales.</p>
-          <details>
-            <summary class="fw-semibold">Créditos de las fotos</summary>
-            <p class="small mt-2 mb-0"><a href="https://www.rawpixel.com/image/5940786/free-public-domain-cc0-photo">Frasco de jarabe</a>, de rawpixel (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>); <a href="https://www.flickr.com/photos/23307937@N04/4269896019">nasty flavor in a bottle</a>, de frankieleon (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>); <a href="https://www.flickr.com/photos/159630537@N08/41871838005">White Pink and Yellow Blister Packs</a>, de Homedust (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>); <a href="https://www.flickr.com/photos/29507259@N02/8488782713">Pile of Ibuprofen tablets</a>, de D Coetzee (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Cetirizine_-_by_Danny_S.jpg">Cetirizine - by Danny S</a>, de Danny S. (<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>); <a href="https://www.flickr.com/photos/8514720@N04/5533266530">Small bottles of hope</a>, de fred_v (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Aldactone_125mg_vials_white_background.jpg">Aldactone 125mg vials white background</a>, de Wesalius (<a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a>); <a href="https://www.flickr.com/photos/31064702@N05/2988216443">all in a day&#x27;s work</a>, de Dawn Huczek (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>); <a href="https://commons.wikimedia.org/wiki/File:LRP_sunscreen_bottle.jpg">LRP sunscreen bottle</a>, de Netstars22 (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>); <a href="https://commons.wikimedia.org/wiki/File:Canesten.jpg">Canesten</a>, de Editor182 (<a href="https://commons.wikimedia.org/wiki/File:Canesten.jpg">Public domain</a>); <a href="https://commons.wikimedia.org/wiki/File:Woman_applying_cream_to_hand.jpg">Woman applying cream to hand</a>, de Moose Photos (<a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a>). Fotos recortadas y reducidas.</p>
-          </details>
-        </section>
-
-        <section class="col-lg-8 mb-5" id="contacto" aria-labelledby="titulo-contacto">
-          <h3 id="titulo-contacto">Contáctanos</h3>
-          <p>Teléfono: <a href="tel:+5115550140">(01) 555 0140</a><br>Correo: <a href="mailto:contacto@example.com">contacto@example.com</a></p>
-          <p class="form-text">Son datos de ejemplo.</p>
-        </section>
+    <section class="container-xl" id="informacion">
+      <h2>Información</h2>
+      <details class="border-bottom py-3">
+        <summary class="fw-semibold">¿Qué productos necesitan receta médica?</summary>
+        <p class="mt-2 mb-0">Los que indican «Con receta». Preséntala al recoger tu pedido.</p>
+      </details>
+      <details class="border-bottom py-3">
+        <summary class="fw-semibold">Información legal y créditos</summary>
+        <p class="mt-2 mb-0">Productos, precios, sedes y teléfonos son de ejemplo. Icono del carrito: <a href="https://fontawesome.com">Font Awesome</a> (CC BY 4.0). Fotos recortadas y reducidas:
+          <a href="https://www.rawpixel.com/image/5940786/free-public-domain-cc0-photo">Frasco de jarabe</a>, de rawpixel (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>);
+          <a href="https://www.flickr.com/photos/159630537@N08/41871838005">White Pink and Yellow Blister Packs</a>, de Homedust (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>);
+          <a href="https://www.flickr.com/photos/29507259@N02/8488782713">Pile of Ibuprofen tablets</a>, de D Coetzee (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>);
+          <a href="https://www.flickr.com/photos/8514720@N04/5533266530">Small bottles of hope</a>, de fred_v (<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>);
+          <a href="https://commons.wikimedia.org/wiki/File:Canesten.jpg">Canesten</a>, de Editor182 (<a href="https://commons.wikimedia.org/wiki/File:Canesten.jpg">Public domain</a>);
+          <a href="https://commons.wikimedia.org/wiki/File:LRP_sunscreen_bottle.jpg">LRP sunscreen bottle</a>, de Netstars22 (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>).</p>
+      </details>
     </section>
   </main>
-
-  <!-- PIE DE PÁGINA GLOBAL -->
-  <footer class="pie mt-5">
-    <div class="container-xl py-4">
-      <nav aria-label="Enlaces legales">
-        <ul class="list-unstyled d-flex flex-wrap column-gap-4 row-gap-2 mb-3">
-          <li><a href="index.html#terminos">Términos y condiciones</a></li>
-          <li><a href="index.html#legal">Información legal</a></li>
-          <li><a href="index.html#contacto">Contáctanos</a></li>
-        </ul>
-      </nav>
-      <p class="mb-0"><small>&copy; <time datetime="2026">2026</time> Inkafarma · Proyecto académico de Desarrollo Web (IDAT), no es el sitio oficial. Iconos: <a href="https://fontawesome.com">Font Awesome Free</a> (CC BY 4.0).</small></p>
-    </div>
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie mt-5 py-4">
+    <p class="container-xl mb-0"><small>&copy; 2026 Inkafarma · Proyecto académico de Desarrollo Web (IDAT), no es el sitio oficial.</small></p>
   </footer>
-
 </body>
 </html>

@@ -9,13 +9,11 @@
   --bs-link-color-rgb: 11, 110, 79;
   --bs-link-hover-color-rgb: 10, 74, 54;
 }
-html { scroll-padding-bottom: 5rem; }
 h1, h2, h3, h4, legend, .marca { font-family: "Sora", sans-serif; font-weight: 700; }
 .cabecera, .portada { background: var(--verde); color: #fff; }
-.menu, .barra, .pie { background: var(--verde-oscuro); color: #fff; }
-.pie a, .marca { color: #fff; }
+.menu, .pie { background: var(--verde-oscuro); color: #fff; }
+.marca { color: #fff; }
 .form-check-input:checked { background-color: var(--verde); border-color: var(--verde); }
-.nav-pills { --bs-nav-pills-link-active-bg: var(--verde); }
 :focus-visible { outline: 3px solid var(--amarillo); outline-offset: 2px; }
 .salto { position: absolute; left: -999px; }
 .salto:focus { position: static; display: block; padding: 0.75rem; }
@@ -23,12 +21,12 @@ h1, h2, h3, h4, legend, .marca { font-family: "Sora", sans-serif; font-weight: 7
 /* 2. TRANSICIONES: cambios suaves de color y de posición */
 .btn, .card, .menu .nav-link { transition: color 0.25s, background-color 0.25s, border-color 0.25s, transform 0.25s; }
 .btn:hover { transform: translateY(-2px); }
-a.card:hover, .producto:hover { border-color: var(--verde); transform: translateY(-5px); }
+.producto:hover { border-color: var(--verde); transform: translateY(-5px); }
 .menu .nav-link { color: #fff; border-bottom: 3px solid transparent; }
 .menu .nav-link:hover, .menu .nav-link[aria-current] { color: var(--amarillo); border-color: var(--amarillo); }
 
 /* 3. LAS 5 ANIMACIONES */
-/* 1) aparecer: textos y tarjetas de la portada al cargar */
+/* 1) aparecer: textos de la portada al cargar */
 @keyframes aparecer { from { opacity: 0; transform: translateY(20px); } }
 .aparece { animation: aparecer 0.7s ease-out backwards; }
 
